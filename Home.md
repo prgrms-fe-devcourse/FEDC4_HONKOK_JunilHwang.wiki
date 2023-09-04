@@ -1,5 +1,3 @@
-# HonKok
-
 ## 목차
 
 - [HONKOK 팀 문화](https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/HONKOK-%ED%8C%80-%EB%AC%B8%ED%99%94)
