@@ -9,4 +9,4 @@
 
 ### 기술 로그
 
-- [기술 스택]()
+- [기술 스택](https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
