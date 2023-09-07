@@ -11,4 +11,4 @@
 - [트러블 슈팅](https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 
 ### 회의 로그
-- [회의록] (https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [회의록](https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
