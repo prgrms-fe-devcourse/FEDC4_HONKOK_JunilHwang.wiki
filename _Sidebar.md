@@ -16,3 +16,7 @@
 ### 회의로그
 
 - [회의록](https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+### 임시 저장소
+
+- [작업 기록](https://github.com/prgrms-fe-devcourse/FEDC4_HONKOK_JunilHwang/wiki/%EC%9E%91%EC%97%85-%EA%B8%B0%EB%A1%9D)
